@@ -80,11 +80,11 @@ Integrated slicers to allow users to filter and explore workforce data dynamical
 📂 **Project Files**
 
 - HR_Analytics_Project.xlsx: Complete Excel workbook containing the analysis, supporting PivotTables and interactive dashboard.
-- images/hr-analytics-dashboard.png: Screenshot of the completed dashboard.
+- https://github.com/josephchibueze/HR-Analytics-Dashboard/blob/main/HR_Analytics_Dashboard.jpg: Screenshot of the completed dashboard.
 
 🚀 **How to Explore the Project**
 
-Download "HR_Analytics_Project.xlsx" from this repository to explore the complete Excel workbook, including the interactive dashboard, supporting PivotTables and analysis.
+Download "https://github.com/josephchibueze/HR-Analytics-Dashboard/blob/main/HR_Analytics%20Project%20by%20Joseph.xlsx" from this repository to explore the complete Excel workbook, including the interactive dashboard, supporting PivotTables and analysis.
 
 👨‍💻 **About the Author**
 
