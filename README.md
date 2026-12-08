@@ -30,7 +30,7 @@ These findings highlight workforce patterns that HR teams can investigate furthe
 
 📊 **Dashboard Preview**
 
-"HR Analytics Dashboard" (images/hr-analytics-dashboard.png)
+"HR Analytics Dashboard" (https://github.com/josephchibueze/HR-Analytics-Dashboard/blob/main/HR_Analytics_Dashboard.jpg)
 
 🎯 Dashboard Features
 
